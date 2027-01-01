@@ -28,7 +28,7 @@ All three are open source, and you can host everything yourself.
 - **Sending** is off unless you enable it. When enabled, agents can reply once when someone you know writes. Anything else needs your approval, unless you've allowed the recipient.
 
 > [!WARNING]
-> Anyone who can text you can put words in front of your agent. See what lata [does and doesn't protect against](https://github.com/hilosylatas/lata/blob/main/docs/security.md).
+> Anyone who can text you can put words in front of your agent. See what lata [does and doesn't protect against](https://github.com/hilosylatas/lata/blob/main/docs/privacy-and-security.md).
 
 ## Get started
 
