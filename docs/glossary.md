@@ -55,10 +55,13 @@ Never use Apple's name for Undo Send, because lata can't take back a text that w
 | filter | A rule that hides some messages from agents. The Chinese is clearer for a rule than Apple's 过滤器, so it is an exception. | 过滤规则 | filtro | filtre |
 | remove | Take away an allowed sender, a filter or the connected phone. It deletes no texts. | 移除 | quitar | retirer |
 | expire | A request, page or link no longer works, because its time is up. | 过期 | caducar | expirer |
-| paused | Sending has stopped for now, and can go on later. | 已暂停 | en pausa | en pause |
+| pause, paused | Stop something for now, so that it can go on later. Used for sending, and for the access of agents that connect over the internet, which then can't read or send. Not the same as revoking access: the agents stay connected. | 暂停、已暂停 | pausar, en pausa | mettre en pause, en pause |
+| turn access on again | Let agents go on after their access was paused. Only on the Mac. | 恢复访问 | volver a activar el acceso | réactiver l’accès |
 | connect, connection | Set up an agent or a phone to work with lata. They get opposite powers: an agent can read texts, and send them if the user turned that on, while a phone can approve requests. Always make clear which one is meant. To undo it, a phone is disconnected, and an agent's access is revoked. For the internet, say so: 网络连接, conexión a internet, connexion à Internet. | 连接 | conectar, conexión | connecter, connexion |
 | disconnect | Stop using this phone to approve requests. The user does it in the app, and the Mac then removes the phone. Only for a phone, never an agent. Not the same as losing the internet connection, or signing out. | 断开连接 | desconectar | déconnecter |
 | grant access, revoke access | Let agents use lata, or stop them. Revoking is done on the Mac. For agents, never a phone. | 授予访问权限、撤销访问权限 | conceder el acceso, revocar el acceso | accorder l’accès, révoquer l’accès |
+| certificate | What proves to agents and browsers that they reached the user's Mac. Someone else with one for the same address could intercept the connection. | 证书 | certificado | certificat |
+| intercept | Secretly read or change what is sent over a connection. In Chinese, not 截取, which means taking a part of something, such as a screenshot. | 截获 | interceptar | intercepter |
 | QR code | The square code on the Mac's screen, which a phone scans to connect. | 二维码 | código QR | code QR |
 | confirmation code | The 6 digits that a phone shows while it is being connected, and that the user types on the Mac. Not the QR code, and not a sign-in code that someone gets by text. | 确认码 | código de confirmación | code de confirmation |
 | tap | Touch something on a phone's screen. | 轻点 | tocar | toucher |
